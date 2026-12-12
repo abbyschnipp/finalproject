@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  padding: 20px;
+
+  background-image: url("america.jpg");   /* your image file name */
+  background-size: cover;            /* image fills the whole screen */
+  background-position: center;       /* keeps the middle of the image in view */
+  background-attachment: fixed;      /* image stays put while the page scrolls */
+  background-color: #f0f4f7;         /* backup color if the image doesn't load */
+
+  font-family: Georgia, serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #222222;
+}
+
+/* ---------- THE BOX ---------- */
+.container {
+  max-width: 700px;
+  margin: 30px auto;   /* 30px top and bottom, auto = centered left and right */
+  padding: 30px;             
+
+  background-color: #ffffff;     /* color of the box: change this */
+  border: 2px solid #ffffff;     /* outline of the box: change color or width */
+  border-radius: 0px;           /* how curved the corners are: bigger = rounder */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);   /* the drop shadow */
+}
+
+
+/* ---------- HEADLINE ---------- */
+h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 42px;
+  color: #000000;
+  line-height: 1.2;
+  margin-top: 0;
+}
+
+/* ---------- BYLINE ---------- */
+.byline {
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333333;
+}
+
+/* ---------- DATE ---------- */
+.date {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #777777;
+}
+
+/* ---------- STORY TEXT ---------- */
+.story p {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  color: #222222;
+}
+
+/* ---------- CHARTS ---------- */
+.viz {
+  margin: 30px 0;                /* space above and below each chart */
+  padding: 15px;                 /* space between the box edge and the chart */
+
+  background-color: #f0f4f7;     /* color of the chart box */
+  border: 2px solid #f0f4f7;     /* outline: change color or width */
+  border-radius: 0;              /* 0 = square corners; raise for curved */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);   /* optional soft shadow */
+
+}
